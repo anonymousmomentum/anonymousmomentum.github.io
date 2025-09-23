@@ -1,2 +1,1 @@
-# anonymousmomentum.github.io
-Space
+# amdigits
